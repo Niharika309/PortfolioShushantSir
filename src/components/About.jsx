@@ -2,23 +2,23 @@ const About = () => {
   const coreValues = [
     {
       icon: "🎯",
-      title: "Customer Obsession",
-      description: "Every solution I build starts with understanding the customer's real needs and pain points."
+      title: "Customer-Centric Engineering",
+      description: "Building solutions that start with user needs and create real business impact."
     },
     {
       icon: "👥",
-      title: "Leadership",
-      description: "Leading by example in Agile teams, mentoring junior developers, and driving technical excellence."
+      title: "Technical Ownership",
+      description: "Taking full responsibility from design to deployment with precision and accountability."
     },
     {
       icon: "📈",
-      title: "System Scalability",
-      description: "Designing systems that grow with business needs, handling millions of transactions efficiently."
+      title: "Scalability & Reliability",
+      description: "Designing cloud-native systems that perform, scale, and stay resilient under load."
     },
     {
       icon: "🔬",
-      title: "Research & Innovation",
-      description: "Continuously exploring emerging technologies like AI/ML to drive smarter, data-driven solutions."
+      title: "Continuous Learning & Innovation",
+      description: "Always evolving with new technologies to build smarter, future-ready solutions."
     }
   ]
 
@@ -43,6 +43,11 @@ const About = () => {
 
 
 
+
+
+
+
+
   return (
     <section id="about" className="py-20 px-6 bg-black/20">
       <div className="max-w-6xl mx-auto">
@@ -62,23 +67,21 @@ const About = () => {
             {/* Story Text */}
             <div className="mb-8">
               <p className="text-gray-300 leading-relaxed mb-6">
-                I fell in love with Java because it gave me the power to build secure, scalable
-                systems through its simplicity, portability, and strong ecosystem. But more
-                importantly, it allowed me to solve customer problems that make a
-                meaningful impact.
+                I discovered my passion for software engineering through the art of building systems
+                that truly make an impact. What began with curiosity about
+                how technology drives business processes soon grew into a mission
+                to design solutions that are scalable, reliable, and meaningful.
               </p>
               <p className="text-gray-300 leading-relaxed mb-6">
-                Early in my career, I became fascinated by how technology connects every part of
-                business—whether in banking, healthcare, or insurance. I realized that behind
-                every process, from transactions to patient care, there's a flow of data waiting to
-                be optimized.
+                Over the past 4+ years, I’ve specialized in Java Full Stack development — mastering Spring Boot,
+                Angular, and React to create enterprise-grade applications across finance, healthcare, and technology.
+                My work focuses on transforming complex challenges into efficient, data-driven systems that deliver measurable business outcomes.
               </p>
               <p className="text-gray-300 leading-relaxed">
-                This insight drove me to master Java Full Stack development, cloud-native
-                architectures, and microservices, where I could transform complex workflows into
-                scalable, real-world solutions. Today, I focus on building enterprise-grade systems
-                that enable organizations to innovate faster and make smarter, data-driven
-                decisions.
+                Today, I architect and build cloud-native solutions on AWS and Azure,
+                leveraging microservices and distributed system design to power innovation at scale.
+                For me, software engineering isn’t just a career — it’s a continuous journey of learning, leadership,
+                and building technology that truly matters.
               </p>
             </div>
 
